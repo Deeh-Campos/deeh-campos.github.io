@@ -1,0 +1,11 @@
+PORTFÓLIO DÉBORA CAMPOS — como ver e publicar
+
+VER NO COMPUTADOR: descompacte o ZIP e dê dois cliques em index.html.
+
+PUBLICAR NO GITHUB PAGES (conta Deeh-Campos):
+1. Em github.com clique em "New repository". Nome: deeh-campos.github.io  (Public). Create repository.
+2. Clique em "uploading an existing file" e arraste TODO o conteúdo da pasta (index.html, style.css, script.js e as pastas img e videos). Envie por partes se preciso (limite de 25 MB por arquivo no navegador; os vídeos têm cerca de 20 MB). Clique em Commit changes.
+3. Settings > Pages > Branch: main / (root) > Save.
+4. Em 1 a 3 minutos o site abre em https://deeh-campos.github.io
+
+LOGO: coloque sua logo (PNG com fundo transparente) em img/logo.png e ela substitui o título "Débora Campos" automaticamente.
